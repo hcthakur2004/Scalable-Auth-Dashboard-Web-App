@@ -1,0 +1,36 @@
+{
+    "name": "auth-dashboard-backend",
+    "version": "1.0.0",
+    "description": "Backend API for Auth Dashboard with JWT authentication and RBAC",
+    "main": "src/server.js",
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "nodemon src/server.js",
+        "test": "echo \"Tests not implemented yet\" && exit 0"
+    },
+    "keywords": [
+        "express",
+        "jwt",
+        "authentication",
+        "mongodb",
+        "rest-api",
+        "rbac"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "bcrypt": "^5.1.1",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "express-validator": "^7.0.1",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.0.3",
+        "swagger-jsdoc": "^6.2.8",
+        "swagger-ui-express": "^5.0.0"
+    },
+    "devDependencies": {
+        "mongodb-memory-server": "^10.4.1",
+        "nodemon": "^3.0.2"
+    }
+}
